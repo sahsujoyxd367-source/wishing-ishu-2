@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142a2c">
+<title>Letters from the Winter Star — For Ishu</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root{--cream:#fff8ec;--gold:#f1d49a;--mint:#b9d8c8;--deep:#183436}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 12%,#355b55 0%,#203f40 42%,#101f2a 100%);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+#sky{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.twinkle{position:absolute;color:#fff0c8;text-shadow:0 0 10px #ffe6a5;animation:twinkle 3s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.25;transform:scale(.65)}}
+.wrap{max-width:930px;margin:auto;padding:24px 22px 75px;position:relative;z-index:1;text-align:center}
+header{display:flex;justify-content:space-between;gap:12px;color:#d3dfd4;font-size:10px;letter-spacing:.19em;text-transform:uppercase}
+header span:last-child{letter-spacing:.06em;text-transform:none}
+.hero{padding:70px 0 0}
+.kicker{font-size:10px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font:500 clamp(50px,9vw,88px)/1.02 'Playfair Display',serif;margin:19px 0 15px}
+h1 em{font-weight:500;color:#e8d5ae}
+.intro{max-width:550px;margin:auto;color:#d2ded7;font-size:14px;line-height:1.9}
+.scene{height:300px;max-width:620px;margin:8px auto 20px;position:relative;display:grid;place-items:center}
+.moon{width:142px;height:142px;border-radius:50%;background:linear-gradient(135deg,#fff4d4,#e8d7b0);box-shadow:0 0 38px #ffedc177,0 0 110px #d7e9c833;position:relative}
+.moon:after{content:"";position:absolute;width:128px;height:128px;border-radius:50%;background:#294a49;left:29px;top:-9px}
+.ring{position:absolute;width:250px;height:250px;border:1px solid #f1dfb34a;border-radius:50%;transform:rotate(-28deg)}
+.ring:before{content:"✦";position:absolute;top:28px;left:28px;color:#ffe5a8;font-size:20px}
+.ring:after{content:"✧";position:absolute;bottom:25px;right:18px;color:#e4d5ac;font-size:25px}
+.comet{position:absolute;left:17%;top:24%;font-size:25px;transform:rotate(-24deg);animation:float 5s ease-in-out infinite}
+.spark{position:absolute;color:#f5dfac;font-size:18px;animation:float 4s ease-in-out infinite}
+.a{right:17%;top:22%}.b{left:23%;bottom:16%;animation-delay:1s}.c{right:23%;bottom:20%;animation-delay:2s}
+@keyframes float{50%{transform:translate(9px,-13px) rotate(9deg)}}
+.card{max-width:680px;margin:auto;background:var(--cream);color:#304541;padding:clamp(28px,5vw,46px);border-radius:22px;box-shadow:0 25px 75px #07151988;position:relative}
+.card:before{content:"";position:absolute;inset:9px;border:1px solid #d8c8a9;border-radius:15px;pointer-events:none}
+.seal{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;background:#e9ddc5;color:#8b7350;font-size:23px}
+.label{font-size:10px;letter-spacing:.23em;text-transform:uppercase;color:#9a8260;font-weight:700}
+.card h2{font:500 clamp(30px,5vw,43px) 'Playfair Display',serif;color:#31534a;margin:12px 0}
+.card>p{max-width:500px;margin:0 auto;color:#62716a;font-size:14px;line-height:1.9}
+button{font:600 12px 'DM Sans',sans-serif;border:0;border-radius:999px;padding:14px 23px;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px)}
+.primary{margin-top:23px;background:#31574d;color:#fff8ec;box-shadow:0 8px 20px #31574d30}
+.letter{max-height:0;overflow:hidden;transition:max-height .9s ease}
+.letter.open{max-height:550px}
+.letter-inner{margin-top:22px;padding-top:20px;border-top:1px solid #dfd7c7;text-align:left}
+.letter-inner p{font:16px/1.9 'Playfair Display',serif;color:#52635b;margin:0 0 12px}
+.letter-inner .sign{text-align:right;color:#a17b61;font-style:italic;font-size:19px}
+.wish{margin:72px auto 0;max-width:650px}
+.wish h3{font:500 34px 'Playfair Display',serif;margin:12px 0}
+.wish>p{color:#d0ded7;font-size:13px;line-height:1.8}
+.snowglobe{width:142px;height:156px;margin:25px auto 15px;position:relative;cursor:pointer;transition:.25s;filter:drop-shadow(0 12px 20px #06141688)}
+.snowglobe:hover{transform:translateY(-5px) rotate(-3deg)}
+.globe{position:absolute;left:9px;top:0;width:124px;height:124px;border-radius:50%;border:3px solid #e9e7d8aa;background:radial-gradient(circle at 35% 25%,#ffffff55,#d4e8d022 60%,#fff2 100%);box-shadow:inset 8px 0 18px #fff3}
+.globe:before{content:"✦  ·  ❄";position:absolute;top:25px;left:23px;color:#fff0c9;font-size:13px;letter-spacing:7px}
+.globe:after{content:"🎄";position:absolute;left:40px;top:46px;font-size:36px}
+.base{position:absolute;bottom:8px;left:0;width:142px;height:25px;border-radius:7px 7px 13px 13px;background:linear-gradient(#d9bd8d,#9e8058);border:2px solid #e9d6ad}
+.hint{font-size:10px;color:#d6e1d9;letter-spacing:.15em}
+.secret{display:none;max-width:490px;margin:18px auto 0;padding:19px;border:1px solid #ffffff33;border-radius:16px;background:#ffffff0c;color:#f8e9c8;font:italic 18px/1.65 'Playfair Display',serif}
+.secret.show{display:block;animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+footer{margin-top:76px;color:#9bb2a8;font-size:10px;letter-spacing:.19em;text-transform:uppercase}
+@media(max-width:520px){.hero{padding-top:58px}.scene{height:260px}.moon{width:120px;height:120px}.moon:after{width:108px;height:108px}.ring{width:215px;height:215px}.comet{left:8%}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<div class="wrap">
+<header><span>✧ The winter post office ✧</span><span>One little note, just for you</span></header>
+<section class="hero">
+<div class="kicker">A Christmas keepsake · December 25</div>
+<h1>Dear <em>Ishu.</em></h1>
+<p class="intro">Somewhere between the quiet winter sky and the glow of Christmas lights, there's a little note with your name on it. This one found its way here just for you. ✨</p>
+</section>
+<div class="scene" aria-label="A glowing crescent moon with a ring of winter starlight">
+<div class="ring"></div><div class="moon"></div><div class="comet">☄</div><div class="spark a">✧</div><div class="spark b">❄</div><div class="spark c">✦</div>
+</div>
+<section class="card">
+<div class="seal">❄</div>
+<div class="label">A postcard from a quiet winter night</div>
+<h2>Merry Christmas, Ishu ♡</h2>
+<p>Wishing you a Christmas full of soft moments, warm laughter, tiny surprises, and the kind of happiness that stays with you even after the festive lights fade.</p>
+<button class="primary" id="letterBtn">Unseal your little letter ✉</button>
+<div class="letter" id="letter">
+<div class="letter-inner">
+<p>Hey Ishu,</p>
+<p>I wanted to make you something a little different this Christmas — a small corner of the internet filled with a little warmth, just for you.</p>
+<p>Some people have a lovely way of making the world feel brighter without even knowing it. I think you're one of them. I don't expect anything in return; I simply wanted to send a little kindness your way and remind you that you're appreciated.</p>
+<p>May the coming days bring you reasons to laugh, courage for every dream you chase, and beautiful surprises when you least expect them. Keep shining in your own way.</p>
+<p class="sign">A little wish, sent with care ♡</p>
+</div>
+</div>
+</section>
+<section class="wish">
+<div class="kicker">A tiny winter surprise</div>
+<h3>A snow globe with a wish inside.</h3>
+<p>Give the little globe a tap. There's one more Christmas wish waiting for you.</p>
+<div class="snowglobe" id="globe" role="button" tabindex="0" aria-label="Shake open the snow globe"><div class="globe"></div><div class="base"></div></div>
+<div class="hint">TAP THE SNOW GLOBE</div>
+<div class="secret" id="secret">May your heart feel light, your dreams feel close, and may life keep leaving little stars along your path. You deserve all the gentle, wonderful things. ✨</div>
+</section>
+<footer>Made with care · A little Christmas magic for Ishu</footer>
+</div>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<95;i++){const s=document.createElement('span');s.className='twinkle';s.textContent=Math.random()>.55?'✦':'·';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(7+Math.random()*12)+'px';s.style.animationDelay=Math.random()*4+'s';s.style.animationDuration=(2+Math.random()*4)+'s';sky.appendChild(s)}
+const letter=document.getElementById('letter'),btn=document.getElementById('letterBtn');
+btn.addEventListener('click',()=>{letter.classList.toggle('open');btn.textContent=letter.classList.contains('open')?'Seal the letter ♡':'Unseal your little letter ✉'});
+const globe=document.getElementById('globe'),secret=document.getElementById('secret');
+function reveal(){secret.classList.toggle('show');globe.animate([{transform:'rotate(0) scale(1)'},{transform:'rotate(-8deg) scale(1.06)'},{transform:'rotate(7deg) scale(1.04)'},{transform:'rotate(0) scale(1)'}],{duration:550,easing:'ease-out'})}
+globe.addEventListener('click',reveal);globe.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal()}});
+</script>
+</body></html>
